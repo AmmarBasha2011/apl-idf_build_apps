@@ -1,20 +1,20 @@
 {
-  "name": "idf_build_apps",
-  "package": "idf-build-apps",
-  "version": "1.0.0",
-  "title": "مكتبة idf_build_apps — مكتبة idf_build_apps للغة APL للغة APL",
-  "description": "مكتبة idf_build_apps للغة APL. كلمات عربية للغة APL تلف حزمة idf_build_apps.",
-  "entry": "idf_build_apps_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "idf-build-apps"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "idf_build_apps"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-idf_build_apps"
+ "name": "idf_build_apps",
+ "package": "idf-build-apps",
+ "version": "1.0.0",
+ "title": "مكتبة idf_build_apps للغة APL",
+ "description": "مكتبة idf_build_apps للغة APL. كلمات عربية للغة APL تلف حزمة idf_build_apps.",
+ "entry": "idf_build_apps_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "idf-build-apps"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "idf_build_apps"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-idf_build_apps"
 }
